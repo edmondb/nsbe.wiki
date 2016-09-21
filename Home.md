@@ -1,1 +1,1 @@
-Welcome to the nsbe wiki!
+Please look at the [Agenda](http://github.com/edmondb/nsbe/wiki/Agenda) page for more details.
