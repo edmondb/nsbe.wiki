@@ -1,9 +1,9 @@
 ### Lectures
 
 * __September 3__ - Python Intro
-  * [Python code & interpreter (15 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/00_General_Remarks/PBC2016_OneDay_Intro.ipynb)
-  * [data structures (15 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/03_List_Tuple_Dict/PBC2016_ListDictionaryTuples.ipynb)
-  * [conditionals (15 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/02_Conditionals_Loops/PBC20161d_ConditionalLoops.ipynb)
+  * [Python code & interpreter (15 min)](http://github.com/edmondb/nsbe/blob/master/Lectures/Week_01/01_Intro.ipynb)
+  * [Data Structures (15 min)](http://github.com/edmondb/nsbe/blob/master/Lectures/Week_01/02_data_structures.ipynb)
+  * [Conditionals & Loops (15 min)](http://github.com/edmondb/nsbe/blob/master/Lectures/Week_01/03_conditionals_loops.ipynb)
 * __September 10__ - Python Intro
   * [Loops (15 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/02_Conditionals_Loops/PBC20161d_ConditionalLoops.ipynb)
   * [Functions and Modules (25 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/04_Function_Module/PBC2016_FunctionsModules.ipynb)
